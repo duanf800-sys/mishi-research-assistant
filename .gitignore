@@ -1,0 +1,10 @@
+.env
+.env.*
+*.xlsx
+*.xls
+*.csv
+*.json
+*.log
+*.token
+*.key
+*.pem

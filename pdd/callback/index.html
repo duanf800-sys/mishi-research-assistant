@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>授权回调｜觅势研判助手</title>
+    <link rel="icon" type="image/png" href="../../assets/favicon-64.png" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../../">
+        <img src="../../assets/app-icon-260.png" alt="" width="46" height="46" />
+        <span>觅势研判助手</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="../../#product">产品说明</a>
+        <a href="../../#data-use">数据使用</a>
+        <a href="../../privacy/">隐私说明</a>
+      </nav>
+    </header>
+
+    <main class="callback-page">
+      <section class="callback-card" aria-live="polite">
+        <img class="callback-icon" src="../../assets/app-icon-260.png" alt="" />
+        <h1 id="callback-title">回调地址可用</h1>
+        <p id="callback-message">此页面用于接收开放平台授权结果。当前未检测到授权参数。</p>
+        <div class="callback-details" id="callback-details"></div>
+        <a class="back-link" href="../../">返回应用介绍页</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>觅势研判助手 · 授权回调页</span>
+      <a href="../../privacy/">隐私说明</a>
+    </footer>
+
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const title = document.querySelector('#callback-title');
+      const message = document.querySelector('#callback-message');
+      const details = document.querySelector('#callback-details');
+
+      const mask = (value) => {
+        if (!value) return '';
+        if (value.length <= 10) return `${value.slice(0, 2)}••••${value.slice(-2)}`;
+        return `${value.slice(0, 6)}••••••${value.slice(-4)}`;
+      };
+
+      if (params.has('error') || params.has('error_code')) {
+        title.textContent = '授权未完成';
+        message.textContent = '开放平台返回了错误信息，请返回控制台检查授权状态。';
+        details.textContent = `error: ${params.get('error') || params.get('error_code')}\nmessage: ${params.get('error_description') || params.get('error_msg') || '未提供'}`;
+        details.classList.add('is-visible');
+      } else if (params.has('code')) {
+        title.textContent = '授权参数已收到';
+        message.textContent = '浏览器已收到授权码。本页面不会上传、保存或交换该授权码。';
+        details.textContent = `code: ${mask(params.get('code'))}\nstate: ${mask(params.get('state') || '未提供')}`;
+        details.classList.add('is-visible');
+      }
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="觅势研判助手是一款用于内部消费趋势研究与商品选品分析的只读工具。" />
+    <title>觅势研判助手｜内部商品研究工具</title>
+    <link rel="icon" type="image/png" href="./assets/favicon-64.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="觅势研判助手首页">
+        <img src="./assets/app-icon-260.png" alt="" width="46" height="46" />
+        <span>觅势研判助手</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#product">产品说明</a>
+        <a href="#data-use">数据使用</a>
+        <a href="./privacy/">隐私说明</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">让热点变成<br />可验证的选品线索</h1>
+          <p>
+            觅势研判助手通过查询已授权的开放平台商品信息，汇总价格与市场信号，
+            生成本地 Excel 报告，为内部研究与判断提供只读、可追溯的参考依据。
+          </p>
+          <a class="text-link" href="#data-use">
+            查看数据说明
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" /></svg>
+          </a>
+        </div>
+
+        <div class="hero-visual" aria-label="趋势观察与分析示意图">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <img class="hero-mark" src="./assets/app-icon-260.png" alt="觅势研判助手图标" />
+          <svg class="trend-line" viewBox="0 0 500 260" role="img" aria-label="逐步上升的趋势线">
+            <defs>
+              <linearGradient id="lineGradient" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#7ca8f4" />
+                <stop offset="1" stop-color="#1f63e9" />
+              </linearGradient>
+            </defs>
+            <path class="trend-path-shadow" d="M18 228 116 170 208 196 303 112 390 136 474 42" />
+            <path class="trend-path" d="M18 228 116 170 208 196 303 112 390 136 474 42" />
+            <g class="trend-points">
+              <circle cx="116" cy="170" r="8" />
+              <circle cx="208" cy="196" r="8" />
+              <circle cx="303" cy="112" r="8" />
+              <circle cx="390" cy="136" r="8" />
+            </g>
+            <path class="trend-arrow" d="M449 48 478 38 470 68" />
+          </svg>
+          <div class="bar bar-one"></div>
+          <div class="bar bar-two"></div>
+          <div class="bar bar-three"></div>
+          <div class="bar bar-four"></div>
+        </div>
+      </section>
+
+      <section class="section workflow-section" id="product" aria-labelledby="product-title">
+        <h2 id="product-title">产品说明</h2>
+        <div class="workflow" role="list">
+          <article class="workflow-step" role="listitem">
+            <div class="step-heading"><span>1</span><h3>查询开放平台</h3></div>
+            <svg class="step-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <circle cx="39" cy="39" r="25" />
+              <path d="m58 58 21 21M28 33h24M28 43h18M28 53h13" />
+            </svg>
+            <p>基于已授权的开放平台接口，按关键词、类目等条件进行商品信息查询。</p>
+          </article>
+          <div class="workflow-arrow" aria-hidden="true">→</div>
+          <article class="workflow-step" role="listitem">
+            <div class="step-heading"><span>2</span><h3>汇总与信号分析</h3></div>
+            <svg class="step-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <path d="M18 70h60M24 61V47M42 61V31M60 61V40M78 61V20" />
+              <path d="m22 37 19-14 18 8 19-17" />
+              <circle cx="22" cy="37" r="3" /><circle cx="41" cy="23" r="3" /><circle cx="59" cy="31" r="3" /><circle cx="78" cy="14" r="3" />
+            </svg>
+            <p>汇总商品价格、销量区间、评价等公开信息，结合趋势与竞争信号进行结构化分析。</p>
+          </article>
+          <div class="workflow-arrow" aria-hidden="true">→</div>
+          <article class="workflow-step" role="listitem">
+            <div class="step-heading"><span>3</span><h3>生成本地报告</h3></div>
+            <svg class="step-icon" viewBox="0 0 96 96" aria-hidden="true">
+              <path d="M25 14h34l15 15v53H25z" /><path d="M59 14v16h15M36 44h27M36 55h27M36 66h18" />
+            </svg>
+            <p>生成只读的 Excel 研究报告，支持本地保存与内部复核，便于追溯数据来源。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="principles" id="data-use" aria-labelledby="data-title">
+        <h2 id="data-title">数据使用原则</h2>
+        <div class="principle-grid">
+          <article>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 40 10v12c0 11-6 18-16 22C14 40 8 33 8 22V10z" /><path d="m17 24 5 5 10-11" /></svg>
+            <div><h3>合规授权</h3><p>仅使用已获得授权的开放平台数据。</p></div>
+          </article>
+          <article>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="19" width="30" height="24" rx="5" /><path d="M15 19v-5a9 9 0 0 1 18 0v5M24 29v6" /></svg>
+            <div><h3>最小必要</h3><p>仅查询与研究目标相关的必要信息。</p></div>
+          </article>
+          <article>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17" /><path d="M24 7v17l12 12" /></svg>
+            <div><h3>只读不写入</h3><p>仅查询与分析，不修改或写入平台数据。</p></div>
+          </article>
+          <article>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 6h23l6 6v30H10zM17 17h15M17 25h15" /><circle cx="31" cy="34" r="7" /><path d="m36 39 6 6" /></svg>
+            <div><h3>可追溯可复核</h3><p>保留数据来源、采集时间与处理记录。</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section boundaries" aria-labelledby="boundary-title">
+        <h2 id="boundary-title">明确的能力边界</h2>
+        <dl>
+          <div><dt>非交易平台</dt><dd>本工具不提供商品交易、下单、支付、物流等任何交易相关功能。</dd></div>
+          <div><dt>只读与分析</dt><dd>仅进行信息查询、汇总与分析，不更改第三方平台的数据状态。</dd></div>
+          <div><dt>不保证结果</dt><dd>数据可能存在滞后或不完整，分析结果仅供内部研究参考。</dd></div>
+          <div><dt>仅限内部使用</dt><dd>本工具用于内部商品研究与判断，不面向消费者或外部用户开放。</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer>
+      <span>觅势研判助手 · 内部商品研究工具</span>
+      <a href="./privacy/">隐私说明</a>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+
